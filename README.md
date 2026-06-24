@@ -158,3 +158,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - 📧 Email: your.email@example.com
 - 🐛 Issues: Open an issue on GitHub
 - 📚 Docs: [Streamlit Documentation](https://docs.streamlit.io/)
+- 
